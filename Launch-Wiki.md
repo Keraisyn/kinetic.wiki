@@ -35,23 +35,23 @@ The randomizing of the backgrounds is done using simple CSS and JavaScript. The 
 
 Mostly, the code runs in JavaScript.
 
-`function background() {
+`function background() {`
   
-  var backgroundImages = [
-    "/backgrounds/background_01.jpeg",
-    "/backgrounds/background_02.jpeg",
-    "/backgrounds/background_03.jpeg",
-    "/backgrounds/background_04.jpeg",
-    "/backgrounds/background_05.jpeg",
-    "/backgrounds/background_06.jpeg",
-    "/backgrounds/background_07.jpeg"
-    ];
+  `var backgroundImages = [`
+    `"/backgrounds/background_01.jpeg",`
+    `"/backgrounds/background_02.jpeg",`
+    `"/backgrounds/background_03.jpeg",`
+    `"/backgrounds/background_04.jpeg",`
+    `"/backgrounds/background_05.jpeg",`
+    `"/backgrounds/background_06.jpeg",`
+    `"/backgrounds/background_07.jpeg"`
+    `];`
     
-  var random = Math.floor(Math.random() * backgroundImages.length);
+  `var random = Math.floor(Math.random() * backgroundImages.length);`
   
-  image = "url(" + backgroundImages[random] + ")";
-  document.body.style.backgroundImage = image;
-}`
+  `image = "url(" + backgroundImages[random] + ")";`
+  `document.body.style.backgroundImage = image;`
+`}`
 
 Backgrounds are in a local file titled _backgrounds_. They are in numerical order, and put into a list. Following this, the function picks a random item from the list and makes it the background of the body, successfully completing the randomizer.
 
